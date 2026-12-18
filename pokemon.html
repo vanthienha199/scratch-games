@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pokemon Egg Hatch: Python games</title>
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#1b1530;color:#fff}
+.wrap{max-width:900px;margin:0 auto;padding:20px}
+h1{font-size:34px;margin:10px 0 4px}.sub{color:#cfc6ff;margin:0 0 18px;font-size:18px}
+.card{background:#2a2147;border:2px solid #5b4bd6;border-radius:18px;padding:18px;margin:0 0 18px}
+.card h2{margin:0 0 6px;font-size:24px}.card p{margin:0 0 12px;color:#ddd6ff;font-size:17px}
+.btn{display:inline-block;font-size:20px;font-weight:bold;padding:14px 22px;border-radius:14px;border:0;margin:4px 8px 4px 0;cursor:pointer;text-decoration:none}
+.copy{background:#ffcc33;color:#1b1530}.go{background:#4cd27a;color:#10291a}
+.ok{color:#7dff9e;font-weight:bold;margin-left:6px;font-size:18px}
+ol{font-size:18px;line-height:1.7}
+</style></head><body><div class="wrap">
+<h1>Pokemon Egg Hatch</h1>
+<p class="sub">Press COPY CODE, then OPEN PROGRAMIZ, delete the old code, paste, and press Run.</p>
+<div class="card"><h2>Tablet version (no typing)</h2><p>Best for iPad and tablets. It cracks 5 eggs by itself. Press Run again for 5 new eggs.</p>
+<button class="btn copy" data-f="python/Pokemon_Egg_Tablet.py">COPY CODE</button><a class="btn go" href="https://www.programiz.com/python-programming/online-compiler/" target="_blank">OPEN PROGRAMIZ</a><span class="ok"></span></div>
+<div class="card"><h2>Deluxe: 27 creatures</h2><p>Type the secret 10-number code to crack each egg. 5% chance of COSMIC!</p>
+<button class="btn copy" data-f="python/Pokemon_Egg_Deluxe.py">COPY CODE</button><a class="btn go" href="https://www.programiz.com/python-programming/online-compiler/" target="_blank">OPEN PROGRAMIZ</a><span class="ok"></span></div>
+<div class="card"><h2>Legendary: 24 creatures</h2><p>More Legendary and 4 Cosmic monsters. Type the 10-number code to crack each egg.</p>
+<button class="btn copy" data-f="python/Pokemon_Egg_Legendary.py">COPY CODE</button><a class="btn go" href="https://www.programiz.com/python-programming/online-compiler/" target="_blank">OPEN PROGRAMIZ</a><span class="ok"></span></div>
+<div class="card"><h2>How to play</h2><ol><li>Press COPY CODE.</li><li>Press OPEN PROGRAMIZ.</li><li>Tap the code box, select all, delete it.</li><li>Paste the new code.</li><li>Press the blue Run button.</li></ol></div>
+</div>
+<script>
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const ok=b.parentNode.querySelector('.ok');try{const t=await (await fetch(b.dataset.f)).text();try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}ok.textContent='Copied!'}catch(e){ok.textContent='Copy failed, try again'}});
+</script></body></html>
